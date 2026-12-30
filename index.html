@@ -1,0 +1,294 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Ritesh Bhatt — AI Automation & Web</title>
+  <meta name="claude:search" content="A dark, minimal personal portfolio for an AI automation and web developer. Visitors move a cursor over a reactive dot field, browse projects with hover previews and a side drawer, throw skill bubbles around a physics playground, and use a command menu. Resembles a studio-style developer portfolio." />
+  <meta name="description" content="Ritesh Bhatt — founder of Airflow Automation. I design AI automations and build fast, quiet websites. Based in Jaipur, working worldwide." />
+  <meta name="theme-color" content="#0b0b0a" />
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><rect width='64' height='64' rx='14' fill='%230b0b0a'/><text x='50%25' y='56%25' text-anchor='middle' dominant-baseline='middle' font-family='Georgia,serif' font-style='italic' font-size='38' fill='%23d6ff3f'>r</text></svg>" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Geist:wght@300;400;500;600&family=Geist+Mono:wght@400;500&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- preloader -->
+  <div class="loader" id="loader" aria-hidden="true">
+    <div class="loader__inner">
+      <span class="loader__name">Ritesh Bhatt</span>
+      <span class="loader__count" id="loaderCount">000</span>
+    </div>
+    <div class="loader__bar"><span id="loaderBar"></span></div>
+  </div>
+
+  <!-- cursor -->
+  <div class="cursor" id="cursor" aria-hidden="true"><span class="cursor__label" id="cursorLabel"></span></div>
+  <div class="cursor-dot" id="cursorDot" aria-hidden="true"></div>
+
+  <div class="grain" aria-hidden="true"></div>
+
+  <!-- nav -->
+  <header class="nav" id="nav">
+    <a href="#home" class="nav__logo" data-cursor="home">rb<span>.</span></a>
+    <nav class="nav__links" aria-label="Primary">
+      <a href="#about">About</a>
+      <a href="#work">Work</a>
+      <a href="#experience">Path</a>
+      <a href="#skills">Stack</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <div class="nav__right">
+      <span class="nav__time mono" id="navTime">--:--</span>
+      <button class="nav__btn mono" id="paletteBtn" aria-label="Open command menu"><kbd id="kbdHint">⌘K</kbd></button>
+      <button class="nav__btn theme" id="themeBtn" aria-label="Toggle theme"><span></span></button>
+    </div>
+  </header>
+
+  <main>
+    <!-- HERO -->
+    <section class="hero" id="home">
+      <canvas class="hero__canvas" id="dots"></canvas>
+      <div class="hero__top mono reveal">
+        <span class="pill"><i class="pulse"></i> Open to internships &amp; projects</span>
+        <span class="hero__loc">Jaipur, IN · 26.91°N 75.78°E</span>
+      </div>
+
+      <h1 class="hero__title" aria-label="Ritesh Bhatt">
+        <span class="hero__line"><span class="split" data-split>Ritesh</span></span>
+        <span class="hero__line hero__line--italic"><span class="split" data-split>Bhatt</span><sup class="hero__sup mono">®</sup></span>
+      </h1>
+
+      <div class="hero__bottom">
+        <p class="hero__role reveal">
+          <span class="mono dim">→</span>
+          <span id="scramble">AI automation engineer</span>
+        </p>
+        <p class="hero__intro reveal">
+          I build AI agents that do the boring work, and websites that feel calm and fast.
+          Founder of <a href="#work" class="u">Airflow Automation</a>, CS undergrad, chronic tinkerer.
+        </p>
+        <div class="hero__cta reveal">
+          <a href="#contact" class="btn btn--solid magnetic" data-cursor="say hi"><span>Start a project</span></a>
+          <a href="#work" class="btn magnetic" data-cursor="scroll"><span>See work ↓</span></a>
+        </div>
+      </div>
+      <div class="hero__hint mono dim">click anywhere · move slowly</div>
+    </section>
+
+    <!-- MARQUEE -->
+    <div class="marquee" aria-hidden="true">
+      <div class="marquee__track" id="marquee">
+        <span>AI Agents</span><i>✦</i><span>TypeScript</span><i>✦</i><span>Java</span><i>✦</i><span>Python</span><i>✦</i><span>n8n</span><i>✦</i><span>Workflow Automation</span><i>✦</i><span>Web Development</span><i>✦</i><span>UI / UX</span><i>✦</i><span>LLM Integrations</span><i>✦</i><span>Chatbots</span><i>✦</i>
+      </div>
+    </div>
+
+    <!-- ABOUT -->
+    <section class="section about" id="about">
+      <div class="section__label mono"><span>01</span> About</div>
+      <p class="about__statement" id="statement">
+        I'm Ritesh — a developer from Jaipur who likes turning messy, repetitive work into quiet little systems that run on their own. I started my first company, BotCircle.ai, in my first year of college, and now I run Airflow Automation, an AI agency that helps businesses automate the boring parts. I write TypeScript, Java and Python, and these days I split my time between client builds, hackathons, and learning how to make software that feels good to use.
+      </p>
+      <div class="about__grid">
+        <div class="fact reveal">
+          <span class="mono dim">Currently</span>
+          <p>Running <em>Airflow Automation</em>, my AI automation agency</p>
+        </div>
+        <div class="fact reveal">
+          <span class="mono dim">Studying</span>
+          <p>B.Tech, Computer Science — Arya College of Engineering &amp; IT, <em>’28</em></p>
+        </div>
+        <div class="fact reveal">
+          <span class="mono dim">Based in</span>
+          <p>Jaipur, Rajasthan — working across <em>timezones</em></p>
+        </div>
+        <div class="fact reveal">
+          <span class="mono dim">Off screen</span>
+          <p>Hackathons, startup ideas, and <em>too many</em> browser tabs</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- WORK -->
+    <section class="section work" id="work">
+      <div class="section__label mono"><span>02</span> Selected work</div>
+      <div class="work__head">
+        <h2 class="h2 reveal">Things I've <em>built</em></h2>
+        <p class="dim reveal">Hover to peek, click to open.</p>
+      </div>
+
+      <ul class="projects" id="projects"></ul>
+    </section>
+
+    <!-- SERVICES -->
+    <section class="section services" id="services">
+      <div class="section__label mono"><span>03</span> How I can help</div>
+      <div class="services__grid">
+        <article class="service reveal" data-tilt>
+          <span class="service__num mono">/01</span>
+          <h3>AI Automation</h3>
+          <p>Agents and workflows that answer leads, sync tools, and handle repetitive ops — built on n8n, APIs and LLMs.</p>
+          <ul class="mono dim"><li>AI agents &amp; chatbots</li><li>CRM &amp; lead workflows</li><li>API + LLM integrations</li></ul>
+        </article>
+        <article class="service reveal" data-tilt>
+          <span class="service__num mono">/02</span>
+          <h3>Web Development</h3>
+          <p>Fast, responsive, modern websites that load instantly and look sharp on every screen.</p>
+          <ul class="mono dim"><li>Landing pages &amp; portfolios</li><li>Business websites</li><li>Performance &amp; SEO basics</li></ul>
+        </article>
+        <article class="service reveal" data-tilt>
+          <span class="service__num mono">/03</span>
+          <h3>UI / UX Design</h3>
+          <p>Interfaces that are simple to use and nice to look at — from wireframes to the final pixel.</p>
+          <ul class="mono dim"><li>Wireframes &amp; prototypes</li><li>Design systems</li><li>Interaction details</li></ul>
+        </article>
+      </div>
+    </section>
+
+    <!-- EXPERIENCE -->
+    <section class="section experience" id="experience">
+      <div class="section__label mono"><span>04</span> The path so far</div>
+      <ol class="timeline" id="timeline">
+        <li class="tl reveal">
+          <button class="tl__row" aria-expanded="false">
+            <span class="tl__year mono">2026 — now</span>
+            <span class="tl__role">Founder</span>
+            <span class="tl__org dim">Airflow Automation</span>
+            <span class="tl__plus" aria-hidden="true"></span>
+          </button>
+          <div class="tl__body"><div>
+            <p>My AI automation agency: chatbots, voice receptionists and CRM workflows that answer, qualify and follow up with leads.</p>
+          </div></div>
+        </li>
+        <li class="tl reveal">
+          <button class="tl__row" aria-expanded="false">
+            <span class="tl__year mono">2026</span>
+            <span class="tl__role">Shipping products</span>
+            <span class="tl__org dim">Independent</span>
+            <span class="tl__plus" aria-hidden="true"></span>
+          </button>
+          <div class="tl__body"><div>
+            <p>Built ClaimBack in TypeScript, the FindIT campus platform in Java and React, a WhatsApp automation system with an owner dashboard, and a customer churn model in Python.</p>
+          </div></div>
+        </li>
+        <li class="tl reveal">
+          <button class="tl__row" aria-expanded="false">
+            <span class="tl__year mono">2025</span>
+            <span class="tl__role">Founder, first company</span>
+            <span class="tl__org dim">BotCircle.ai</span>
+            <span class="tl__plus" aria-hidden="true"></span>
+          </button>
+          <div class="tl__body"><div>
+            <p>My first company: AI chatbots, workflow automation and small internal tools. It taught me how to scope a problem, design the system and ship it.</p>
+          </div></div>
+        </li>
+        <li class="tl reveal">
+          <button class="tl__row" aria-expanded="false">
+            <span class="tl__year mono">2025</span>
+            <span class="tl__role">AceHack 4.0</span>
+            <span class="tl__org dim">Hackathon</span>
+            <span class="tl__plus" aria-hidden="true"></span>
+          </button>
+          <div class="tl__body"><div>
+            <p>Built a game-based learning experience that helps senior citizens get comfortable with everyday digital tasks — big touch targets, gentle pacing, zero jargon.</p>
+          </div></div>
+        </li>
+        <li class="tl reveal">
+          <button class="tl__row" aria-expanded="false">
+            <span class="tl__year mono">2025</span>
+            <span class="tl__role">Hack Arya Verse</span>
+            <span class="tl__org dim">Hackathon</span>
+            <span class="tl__plus" aria-hidden="true"></span>
+          </button>
+          <div class="tl__body"><div>
+            <p>Shipped a project that combined a web front end with automation in the back — idea to working demo inside the hackathon window.</p>
+          </div></div>
+        </li>
+        <li class="tl reveal">
+          <button class="tl__row" aria-expanded="false">
+            <span class="tl__year mono">2024 — ’28</span>
+            <span class="tl__role">B.Tech, Computer Science</span>
+            <span class="tl__org dim">Arya College, Jaipur</span>
+            <span class="tl__plus" aria-hidden="true"></span>
+          </button>
+          <div class="tl__body"><div>
+            <p>Foundations in C, C++, Java, Python, data structures and systems — and a steady excuse to build things on the side.</p>
+          </div></div>
+        </li>
+      </ol>
+    </section>
+
+    <!-- SKILLS -->
+    <section class="section skills" id="skills">
+      <div class="section__label mono"><span>05</span> Stack</div>
+      <div class="skills__head">
+        <h2 class="h2 reveal">Tools I <em>reach</em> for</h2>
+        <p class="dim reveal">Grab one. Throw it. <button class="link mono" id="shakeBtn">shake ↻</button></p>
+      </div>
+      <div class="playground" id="playground" data-cursor="drag">
+        <canvas id="physics"></canvas>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section class="section contact" id="contact">
+      <div class="section__label mono"><span>06</span> Contact</div>
+      <p class="contact__kicker dim reveal">Have an idea, a workflow that eats your week, or a site that needs a glow-up?</p>
+      <a href="https://calendar.app.google/GV6c4zsBCFd4baWG8" target="_blank" rel="noopener" class="contact__big magnetic" data-cursor="book">
+        <span class="split" data-split>Let's talk</span><span class="contact__arrow">↗</span>
+      </a>
+      <div class="contact__links">
+        <a class="clink" href="https://calendar.app.google/GV6c4zsBCFd4baWG8" target="_blank" rel="noopener" data-cursor="book">
+          <span class="mono dim">Calendar</span><span>Book a call</span>
+        </a>
+        <button class="clink" data-copy="riteshdasaundhi8@gmail.com" data-cursor="copy">
+          <span class="mono dim">Email</span><span>riteshdasaundhi8@gmail.com</span>
+        </button>
+        <a class="clink" href="https://www.linkedin.com/in/ritesh-bhatt-bb59442b6" target="_blank" rel="noopener" data-cursor="open">
+          <span class="mono dim">LinkedIn</span><span>/in/ritesh-bhatt</span>
+        </a>
+        <a class="clink" href="tel:+919507135768" data-cursor="call">
+          <span class="mono dim">Phone</span><span>+91 95071 35768</span>
+        </a>
+        <a class="clink" href="https://airflow-automation-iyf1.vercel.app/" target="_blank" rel="noopener" data-cursor="visit">
+          <span class="mono dim">Agency</span><span>Airflow Automation</span>
+        </a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer mono">
+    <span>© 2026 Ritesh Bhatt</span>
+    <span class="dim">Jaipur <span id="footTime">--:--</span> IST</span>
+    <span class="dim hide-sm">Press <kbd id="kbdHint2">⌘K</kbd> for anything</span>
+    <a href="#home" class="u">Back to top ↑</a>
+  </footer>
+
+  <!-- project preview -->
+  <div class="preview" id="preview" aria-hidden="true"><div class="preview__inner" id="previewInner"></div></div>
+
+  <!-- project drawer -->
+  <div class="drawer" id="drawer" aria-hidden="true">
+    <div class="drawer__scrim" data-close></div>
+    <aside class="drawer__panel" role="dialog" aria-modal="true" aria-labelledby="drawerTitle">
+      <button class="drawer__close mono" data-close>Close ✕</button>
+      <div id="drawerContent"></div>
+    </aside>
+  </div>
+
+  <!-- command palette -->
+  <div class="palette" id="palette" aria-hidden="true">
+    <div class="palette__scrim" data-close></div>
+    <div class="palette__box" role="dialog" aria-modal="true" aria-label="Command menu">
+      <input class="palette__input" id="paletteInput" placeholder="Type a command or search…" autocomplete="off" spellcheck="false" />
+      <ul class="palette__list" id="paletteList"></ul>
+      <div class="palette__foot mono dim"><span>↑↓ navigate</span><span>↵ select</span><span>esc close</span></div>
+    </div>
+  </div>
+
+  <div class="toast mono" id="toast" role="status"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
